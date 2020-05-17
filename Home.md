@@ -17,12 +17,12 @@ example:
 ### Minecraft time
 `sour mc_time 20 redstone_block glass`
 
-### Sign
+### Get text from a nearby sign
 `sour sign 20 redstone_block glass`
 
 `sour sign_rotate 0 20 redstone_block glass`
 
-### Chest
+### Count items from a nearby chest
 `sour chest 20 redstone_block glass`
 
 ### Server Usages
