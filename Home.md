@@ -1,9 +1,9 @@
 Sourhub is a Minecraft plugin that creates a dynamic display wall make of blocks.
 
 ## Basic syntax
-`sour [command] [initial_value] [font_size] [text_material] [background_material]`
-
 `sour [command] [font_size] [text_material] [background_material]`
+
+`sour [command] [initial_value] [font_size] [text_material] [background_material]`
 
 ## Examples
 ### Count
