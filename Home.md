@@ -2,4 +2,35 @@ Welcome to the sourhub wiki!
 
 Sourhub is a Minecraft plugin that creates a dynamic display wall make of blocks.
 
-![Display text from a sign](http://g.recordit.co/f71lVOLXaG.gif)
+Count
+syntax: `sour [count_up,count_down] [initial_value] [font_size] [text_material] [background_material]`
+example: 
+`sour count_up 1 20 redstone_block glass`
+`sour count_down 8 20 dirt air`
+
+time
+`sour time 20 redstone_block glass`
+
+Minecraft time
+`sour mc_time 20 redstone_block glass`
+
+Sign
+`sour sign 20 redstone_block glass`
+`sour sign_rotate 0 20 redstone_block glass`
+
+Chest
+`sour chest 20 redstone_block glass`
+
+
+Server Usages:
+`sour cpu_percentage 20 redstone_block glass`
+`sour ram 20 redstone_block glass`
+`sour ram_percentage 20 redstone_block glass`
+`sour disk 20 redstone_block glass`
+`sour disk_percentage 20 redstone_block glass`
+
+Server Info:
+`sour online_players 20 redstone_block glass`
+`sour offline_players 20 redstone_block glass`
+`sour max_players 20 redstone_block glass`
+`sour tps 20 redstone_block glass`
