@@ -7,7 +7,6 @@ Sourhub is a Minecraft plugin that creates a dynamic display wall make of blocks
 
 ## Examples
 ### Count
-example: 
 `sour count_up 1 20 redstone_block glass`
 
 `sour count_down 8 20 dirt air`
