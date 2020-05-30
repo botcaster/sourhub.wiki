@@ -44,3 +44,6 @@ Sourhub is a Minecraft plugin that creates a dynamic display wall make of blocks
 `sour max_players 20 redstone_block glass`
 
 `sour tps 20 redstone_block glass`
+
+### Twitch Number of Viewers
+`sour tvc 20 sealantern air`
